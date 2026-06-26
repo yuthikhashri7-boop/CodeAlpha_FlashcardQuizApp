@@ -1,0 +1,180 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#333;
+    margin-bottom:25px;
+}
+
+.flashcard{
+    background:#f8f9fa;
+    border-left:6px solid #007bff;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.flashcard h2{
+    color:#222;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.flashcard p{
+    color:#555;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.hidden{
+    display:none;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#showBtn{
+    background:#28a745;
+    color:white;
+}
+
+.navigation{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+#prevBtn{
+    background:#6c757d;
+    color:white;
+    width:100%;
+}
+
+#nextBtn{
+    background:#007bff;
+    color:white;
+    width:100%;
+}
+
+hr{
+    margin:25px 0;
+}
+
+.form h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+#addBtn{
+    background:#28a745;
+    color:white;
+    flex:1;
+}
+
+#updateBtn{
+    background:#ffc107;
+    color:#000;
+    flex:1;
+}
+
+#deleteBtn{
+    background:#dc3545;
+    color:white;
+    flex:1;
+}
+
+.count{
+    text-align:center;
+    margin-top:20px;
+    font-size:18px;
+    font-weight:600;
+    color:#444;
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+    .container{
+        padding:20px;
+    }
+
+    .navigation{
+        flex-direction:column;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    button{
+        width:100%;
+    }
+
+    .flashcard h2{
+        font-size:20px;
+    }
+
+}
